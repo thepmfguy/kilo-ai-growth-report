@@ -113,7 +113,7 @@ h1 { font-size: clamp(62px, 6.8vw, 104px); line-height: .94; letter-spacing: -.0
 h1 em { font-family: var(--font-instrument), Georgia, serif; font-weight: 400; color: var(--violet); }
 .hero-deck { max-width: 740px; font-size: clamp(18px, 1.5vw, 23px); line-height: 1.58; color: #555853; letter-spacing: -.024em; }
 .cover-byline { display: flex; align-items: center; gap: 14px; margin-top: 34px; }
-.pff-signature { width: 54px; height: 42px; display: grid; place-items: center; background: var(--lime); border: 1px solid var(--ink); font-size: 12px; font-weight: 900; }
+.pmf-signature { width: 54px; height: 42px; display: grid; place-items: center; background: var(--lime); border: 1px solid var(--ink); font-size: 12px; font-weight: 900; }
 .cover-byline div { display: flex; flex-direction: column; }
 .cover-byline b { font-size: 12px; }
 .cover-byline small { color: #777a74; font-size: 10px; }

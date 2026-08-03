@@ -97,7 +97,7 @@ function SectionHead({ kicker, title, copy }: { kicker: string; title: string; c
 function Folio({ page, chapter }: { page: string; chapter: string }) {
   return (
     <div className="page-folio" aria-hidden="true">
-      <span>PFF field report · Kilo AI</span>
+      <span>Growth report by the PMF guy · Kilo AI</span>
       <span>{chapter}</span>
       <b>{page}</b>
     </div>
@@ -127,8 +127,8 @@ export default function Home() {
     <main className="report">
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Kilo AI case study home">
-          <span className="brand-mark">PFF</span>
-          <span>PFF field notes</span>
+          <span className="brand-mark">PMF</span>
+          <span>the PMF guy</span>
         </a>
         <nav aria-label="Page navigation">
           <a href="#product">Product</a>
@@ -143,14 +143,14 @@ export default function Home() {
         <Folio page="01" chapter="Cover" />
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow"><span></span> Growth strategy case study · August 2026</p>
+            <p className="eyebrow"><span></span> The growth report by the PMF guy · August 2026</p>
             <h1>Kilo AI: how <em>openness</em> became distribution</h1>
             <p className="hero-deck">
               A detailed report on how an open-source coding agent used familiar workflows, model freedom, community proof and search capture to grow in a market full of well-funded incumbents.
             </p>
             <div className="cover-byline">
-              <span className="pff-signature">PFF</span>
-              <div><b>Research and analysis by Gaurav Bisen</b><small>the pff guy · GTM and growth advisor</small></div>
+              <span className="pmf-signature">PMF</span>
+              <div><b>By Gaurav Bisen</b><small>the PMF guy · GTM and growth advisor</small></div>
             </div>
             <div className="hero-actions">
               <a className="button primary" href="#verdict">Begin the report <span>↓</span></a>
@@ -484,8 +484,8 @@ export default function Home() {
       </section>
 
       <footer>
-        <div className="brand"><span className="brand-mark">PFF</span><span>PFF field notes</span></div>
-        <p>Research and analysis by Gaurav Bisen · the pff guy · August 2026</p>
+        <div className="brand"><span className="brand-mark">PMF</span><span>the PMF guy</span></div>
+        <p>The growth report by the PMF guy for Kilo AI · Gaurav Bisen · August 2026</p>
         <a href="#top">Back to top ↑</a>
       </footer>
     </main>
